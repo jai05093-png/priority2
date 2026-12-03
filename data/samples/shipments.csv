@@ -1,0 +1,3 @@
+shipment_id,shipment_status,shipped_at
+1,CONFIRMED,2026-12-01T12:00:00
+2,DRAFT,

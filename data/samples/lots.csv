@@ -1,0 +1,4 @@
+lot_id,product_id,quality_status,expires_on
+1,1,AVAILABLE,2027-01-01
+2,2,AVAILABLE,2027-01-01
+3,2,BLOCKED,2027-01-01

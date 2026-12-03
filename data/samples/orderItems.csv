@@ -1,0 +1,4 @@
+order_item_id,order_id,product_id,ordered_qty_kg
+1,1,1,1000
+2,2,1,400
+3,3,2,50
